@@ -35,8 +35,8 @@ github.com/stretchr/testify v1.9.0 h1:HtqpIVDClZ4nwg75+f6Lvsy/wHu+3BoSGCbBAcpTsT
 github.com/stretchr/testify v1.9.0/go.mod h1:r2ic/lqez/lEtzL7wO/rwa5dbSLXVDPFyf8C91i36aY=
 go.antoniopagano.com/tailo v0.0.11 h1:IwGTMw9fDkAPiC1ru0UwvIu02Vas2K9BcglXcMj30+8=
 go.antoniopagano.com/tailo v0.0.11/go.mod h1:1lrnCSQE6+RVvJ1h9LtjDnxcURHA7N6PCfgs1L/uwR8=
-go.leapkit.dev/core v0.1.12 h1:ARTSRKhuRnvf+m/tnCTWBaXSwK4sxMXiMEusX0I4YwE=
-go.leapkit.dev/core v0.1.12/go.mod h1:nRT9gt5MX7YVstBvURVgjyp+5LE76kEemZiAiyZqfSU=
+go.leapkit.dev/core v0.2.0 h1:WID1qKvQFE27KbC4fzyXKKi5Y0A0XI2b+5OvL4oX3ME=
+go.leapkit.dev/core v0.2.0/go.mod h1:XuJMb4AeaJaaSMuQY+9gppqUceHrxnoXesRYy+MH7Pg=
 go.leapkit.dev/tools v0.1.9 h1:kRsc8PtZqbpbkISP+/DHs415yNwBkHwo1IadIy36LUs=
 go.leapkit.dev/tools v0.1.9/go.mod h1:whf2Muof76qFb0AK10QPihLvhhGfH6brWxLMFrwKEM8=
 golang.org/x/sync v0.8.0 h1:3NFvSEYkUoMifnESzZl15y791HH1qU2xm6eCJU5ZPXQ=
