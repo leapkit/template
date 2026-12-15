@@ -1,8 +1,11 @@
 package main
 
 import (
+	"context"
 	"log/slog"
-	"net/http"
+	"os"
+	"os/signal"
+	"syscall"
 
 	"go.leapkit.dev/template/internal"
 
@@ -12,13 +15,15 @@ import (
 
 // main executable for the application server, it calls the internal package to
 // create the HTTP server and starts listening for incoming requests
-// on the specified address.
+// on the specified address until interrupted.
 func main() {
-	server, addr := internal.New()
-	slog.Info("server started", "addr", addr)
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	defer stop()
 
-	err := http.ListenAndServe(addr, server)
-	// http.ListenAndServe always returns a non-nil error
-	// according to its documentation.
-	slog.Error("server stopped", "error", err)
+	app := internal.New()
+	slog.Info("server started", "addr", app.Addr())
+
+	if err := app.ListenAndServe(ctx); err != nil {
+		slog.Error("server stopped", "error", err)
+	}
 }
