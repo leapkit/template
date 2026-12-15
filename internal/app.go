@@ -3,6 +3,7 @@ package internal
 
 import (
 	"cmp"
+	"context"
 	"embed"
 	"net/http"
 	"os"
@@ -44,9 +45,15 @@ var (
 	sessionName   = cmp.Or(os.Getenv("SESSION_NAME"), "leapkit_session")
 )
 
-// New creates the http handler using the Leapkit server package
-// and returns it with the address it is listening on.
-func New() (http.Handler, string) {
+// App represents the configured HTTP server.
+type App interface {
+	Addr() string
+	Handler() http.Handler
+	ListenAndServe(ctx context.Context) error
+}
+
+// New creates the application server using the Leapkit server package.
+func New() App {
 	// Creating a new server instance with the host and port
 	// variables read from the environment or default values.
 	r := server.New(
@@ -68,5 +75,5 @@ func New() (http.Handler, string) {
 	// Defining the routes in the application.
 	r.HandleFunc("GET /{$}", home.Index)
 
-	return r.Handler(), r.Addr()
+	return r
 }
