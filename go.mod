@@ -1,10 +1,10 @@
 module go.leapkit.dev/template
 
-go 1.24.0
+go 1.27
 
 require (
 	github.com/mattn/go-sqlite3 v1.14.32
-	go.leapkit.dev/core v0.1.12
+	go.leapkit.dev/core v0.2.0
 )
 
 require (
