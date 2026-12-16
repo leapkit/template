@@ -1,36 +1,33 @@
-FROM golang:1.27-alpine AS builder
-RUN apk --update add build-base
+FROM golang:1.27-trixie AS builder
 
 WORKDIR /src/app
 # Adding go.mod and go.sum and downloading dependencies first
 # This is done to leverage Docker layer caching
-ADD go.* .
+COPY go.mod go.sum ./
 RUN go mod download
 
-# Downloading the tailwind binary, musl because this is an Alpine image.
+# Downloading the tailwind binary
 # This is done first to leverage Docker layer caching
-RUN go tool tailo download -v v4.0.6 --musl
+RUN go tool tailo download -v v4.0.6
 
-ADD . .
+COPY . .
 
 # Generating the Tailwind CSS styles with the tailwind binary previously downloaded.
 RUN go tool tailo --i internal/system/assets/tailwind.css -o internal/system/assets/application.css
 
 # Building the migrate command with necessary tags
-RUN go build -tags osusergo,netgo -o bin/migrate ./cmd/migrate
+RUN CGO_ENABLED=1 go build -tags osusergo,netgo -buildvcs=false -o bin/migrate ./cmd/migrate
 
 # Building the app with necessary tags
-RUN go build -tags osusergo,netgo -o bin/app ./cmd/app
+RUN CGO_ENABLED=1 go build -tags osusergo,netgo -buildvcs=false -o bin/app ./cmd/app
 
-FROM alpine
-RUN apk add --no-cache tzdata ca-certificates
+FROM debian:trixie-slim
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends tzdata ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
 
-WORKDIR /bin/
+# Copying binaries from the builder stage
+COPY --from=builder /src/app/bin/app /usr/local/bin/app
+COPY --from=builder /src/app/bin/migrate /usr/local/bin/migrate
 
-# Copying binaries to /bin from the builder stage
-COPY --from=builder /src/app/bin/app .
-COPY --from=builder /src/app/bin/migrate .
-
-# Specifying the shell to use
-SHELL ["/bin/ash", "-c"]
-CMD migrate && app
+CMD ["/bin/sh", "-c", "migrate && exec app"]
