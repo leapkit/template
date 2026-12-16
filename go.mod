@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/mattn/go-sqlite3 v1.14.32
-	go.leapkit.dev/core v0.4.0
+	go.leapkit.dev/core v0.5.0
 )
 
 require (
@@ -16,7 +16,7 @@ require (
 	github.com/lib/pq v1.10.9 // indirect
 	github.com/spf13/pflag v1.0.6 // indirect
 	go.antoniopagano.com/tailo v0.0.11 // indirect
-	go.leapkit.dev/tools v0.1.9 // indirect
+	go.leapkit.dev/tools v0.2.0 // indirect
 	golang.org/x/sys v0.38.0 // indirect
 )
 
