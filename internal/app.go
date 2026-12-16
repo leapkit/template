@@ -37,12 +37,6 @@ var (
 			// mmap_size
 		),
 	)
-
-	// Server configuration variables loaded from
-	host          = cmp.Or(os.Getenv("HOST"), "0.0.0.0")
-	port          = cmp.Or(os.Getenv("PORT"), "3000")
-	sessionSecret = cmp.Or(os.Getenv("SESSION_SECRET"), "d720c059-9664-4980-8169-1158e167ae57")
-	sessionName   = cmp.Or(os.Getenv("SESSION_NAME"), "leapkit_session")
 )
 
 // App represents the configured HTTP server.
@@ -54,6 +48,11 @@ type App interface {
 
 // New creates the application server using the Leapkit server package.
 func New() App {
+	host := cmp.Or(os.Getenv("HOST"), "0.0.0.0")
+	port := cmp.Or(os.Getenv("PORT"), "3000")
+	sessionSecret := cmp.Or(os.Getenv("SESSION_SECRET"), "d720c059-9664-4980-8169-1158e167ae57")
+	sessionName := cmp.Or(os.Getenv("SESSION_NAME"), "leapkit_session")
+
 	// Creating a new server instance with the host and port
 	// variables read from the environment or default values.
 	r := server.New(
