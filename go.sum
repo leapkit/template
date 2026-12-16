@@ -11,12 +11,6 @@ github.com/gobuffalo/plush/v5 v5.0.11 h1:FlThobIUreYx8fM4pH2Sug8TLXfNtmhqj6JO1Qs
 github.com/gobuffalo/plush/v5 v5.0.11/go.mod h1:C08u/VEqzzPBXFF/yqs40P/5Cvc/zlZsMzhCxXyWJmU=
 github.com/gobuffalo/tags/v3 v3.1.4 h1:X/ydLLPhgXV4h04Hp2xlbI2oc5MDaa7eub6zw8oHjsM=
 github.com/gobuffalo/tags/v3 v3.1.4/go.mod h1:ArRNo3ErlHO8BtdA0REaZxijuWnWzF6PUXngmMXd2I0=
-github.com/google/gofuzz v1.2.0 h1:xRy4A+RhZaiKjJ1bPfwQ8sedCA+YS2YcCHW6ec7JMi0=
-github.com/google/gofuzz v1.2.0/go.mod h1:dBl0BpW6vV/+mYPU4Po3pmUjxk6FQPldtuIdl/M65Eg=
-github.com/gorilla/securecookie v1.1.2 h1:YCIWL56dvtr73r6715mJs5ZvhtnY73hBvEF8kXD8ePA=
-github.com/gorilla/securecookie v1.1.2/go.mod h1:NfCASbcHqRSY+3a8tlWJwsQap2VX5pwzwo4h3eOamfo=
-github.com/gorilla/sessions v1.3.0 h1:XYlkq7KcpOB2ZhHBPv5WpjMIxrQosiZanfoy1HLZFzg=
-github.com/gorilla/sessions v1.3.0/go.mod h1:ePLdVu+jbEgHH+KWw8I1z2wqd0BAdAQh/8LRvBeoNcQ=
 github.com/lib/pq v1.10.9 h1:YXG7RB+JIjhP29X+OtkiDnYaXQwpS4JEWq7dtCCRUEw=
 github.com/lib/pq v1.10.9/go.mod h1:AlVN5x4E4T544tWzH6hKfbfQvm3HdbOxrmggDNAPY9o=
 github.com/mattn/go-sqlite3 v1.14.32 h1:JD12Ag3oLy1zQA+BNn74xRgaBbdhbNIDYvQUEuuErjs=
@@ -35,10 +29,10 @@ github.com/stretchr/testify v1.9.0 h1:HtqpIVDClZ4nwg75+f6Lvsy/wHu+3BoSGCbBAcpTsT
 github.com/stretchr/testify v1.9.0/go.mod h1:r2ic/lqez/lEtzL7wO/rwa5dbSLXVDPFyf8C91i36aY=
 go.antoniopagano.com/tailo v0.0.11 h1:IwGTMw9fDkAPiC1ru0UwvIu02Vas2K9BcglXcMj30+8=
 go.antoniopagano.com/tailo v0.0.11/go.mod h1:1lrnCSQE6+RVvJ1h9LtjDnxcURHA7N6PCfgs1L/uwR8=
-go.leapkit.dev/core v0.5.0 h1:MnzG+YcCvU7THuRqUuSFBNJNeA3QwALfQ0Xk/JXn2Gc=
-go.leapkit.dev/core v0.5.0/go.mod h1:XuJMb4AeaJaaSMuQY+9gppqUceHrxnoXesRYy+MH7Pg=
-go.leapkit.dev/tools v0.2.0 h1:7DKDuHiY7waylMgLiK9vnOjXpEWsJ2fzhXa8JYy0shM=
-go.leapkit.dev/tools v0.2.0/go.mod h1:Ksm4oKGRvaXrQ8sGRIRglFcZtCYS6Wpo4jqb/fCFdQs=
+go.leapkit.dev/core v0.5.1 h1:REc7bjkPWC6G75WO9h+KpOT6+7+lhl28dcB9M/r1KCo=
+go.leapkit.dev/core v0.5.1/go.mod h1:BS8B51/G7yFoZ528006/oYus9Qu2+PfliDkryvyjExA=
+go.leapkit.dev/tools v0.2.1 h1:dFZztT5hwZIvXDSVqjMNJ9dlyFyK6HI4vvOz+tvODu0=
+go.leapkit.dev/tools v0.2.1/go.mod h1:txHImgeymfCwKz0VXjEhYBFERdEY+YpvKzc6eh9wV/k=
 golang.org/x/sync v0.8.0 h1:3NFvSEYkUoMifnESzZl15y791HH1qU2xm6eCJU5ZPXQ=
 golang.org/x/sync v0.8.0/go.mod h1:Czt+wKu1gCyEFDUtn0jG5QVvpJ6rzVqr5aXyt9drQfk=
 golang.org/x/sys v0.38.0 h1:3yZWxaJjBmCWXqhN1qh02AkOnCQ1poK6oF+a7xWL6Gc=
