@@ -1,3 +1,4 @@
+-- no-transaction
 -- This folder holds the database migrations for the application
 -- These migrations will run and then update the database schema
 -- as the application is updated
