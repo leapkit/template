@@ -9,6 +9,7 @@ import (
 
 	"go.leapkit.dev/core/db"
 	"go.leapkit.dev/core/server"
+	"go.leapkit.dev/core/server/session"
 	"go.leapkit.dev/template/internal/home"
 	"go.leapkit.dev/template/internal/system/assets"
 )
@@ -53,10 +54,14 @@ func New() App {
 	r := server.New(
 		server.WithHost(host),
 		server.WithPort(port),
-		server.WithSession(sessionSecret, sessionName),
+		server.WithSession(
+			sessionSecret,
+			sessionName,
+			session.WithSecure(os.Getenv("GO_ENV") == "production"),
+		),
 
 		// Mounting the assets folder in the /assets URL path
-		server.WithAssets(assets.Files, "/internal/system/assets"),
+		server.WithAssets(assets.Files, "/assets"),
 	)
 
 	// Defining the routes in the application.

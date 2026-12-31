@@ -31,5 +31,6 @@ func main() {
 
 	if err := app.ListenAndServe(ctx); err != nil {
 		slog.Error("server stopped", "error", err)
+		os.Exit(1)
 	}
 }
