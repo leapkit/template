@@ -11,7 +11,7 @@ require (
 require (
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/lib/pq v1.12.3 // indirect
-	go.leapkit.dev/tools v0.2.4 // indirect
+	go.leapkit.dev/tools v0.2.5 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 )
 

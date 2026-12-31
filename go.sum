@@ -6,8 +6,8 @@ github.com/mattn/go-sqlite3 v1.14.55 h1:U2ipyCnQu8LPVzG8ukhA10DbSje3G/Dr9NOV4oGd
 github.com/mattn/go-sqlite3 v1.14.55/go.mod h1:6JTjA44L93a0QCyJef5YvlPoKXntQPjzWv5gtm9sB6w=
 go.leapkit.dev/core v0.5.4 h1:wXWtcH1YXjZGs4q+c5UiZXBPR9/0mpfyoEpeHSqyLzI=
 go.leapkit.dev/core v0.5.4/go.mod h1:Am6pdozGVqXfSYyXzdrQEsjZ1qGUFHR/ET3Ucs4wUTs=
-go.leapkit.dev/tools v0.2.4 h1:Q7y+q83FvHOtWdD5eVk6uXHD9MmjgOXWaPL6G5bqz78=
-go.leapkit.dev/tools v0.2.4/go.mod h1:jyOCq0+OiXsxlwckpZZYJMjWgDV6YjPTfNo2gENTJfw=
+go.leapkit.dev/tools v0.2.5 h1:QoUz/3jCkexta+R8Xiv3iXe2uarFLS67iypNpItpioc=
+go.leapkit.dev/tools v0.2.5/go.mod h1:jyOCq0+OiXsxlwckpZZYJMjWgDV6YjPTfNo2gENTJfw=
 golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
 golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
 maragu.dev/gomponents v1.4.0 h1:Z8H37xDr+ZYv0GiBsrOFdHYjoTGsospoIG+QLOGazwI=
