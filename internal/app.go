@@ -4,21 +4,16 @@ package internal
 import (
 	"cmp"
 	"context"
-	"embed"
 	"net/http"
 	"os"
 
 	"go.leapkit.dev/core/db"
-	"go.leapkit.dev/core/render"
 	"go.leapkit.dev/core/server"
 	"go.leapkit.dev/template/internal/home"
 	"go.leapkit.dev/template/internal/system/assets"
 )
 
 var (
-	//go:embed **/*.html **/*.html
-	tmpls embed.FS
-
 	// DBFn is the database connection builder function
 	// that will be used by the application based on the driver and
 	// connection string.
@@ -63,13 +58,6 @@ func New() App {
 		// Mounting the assets folder in the /assets URL path
 		server.WithAssets(assets.Files, "/internal/system/assets"),
 	)
-
-	// Using the render middleware to load HTML templates
-	// as well as setting a default layout for the application.
-	r.Use(render.Middleware(
-		render.TemplateFS(tmpls, "internal"),
-		render.WithDefaultLayout("system/layout.html"),
-	))
 
 	// Defining the routes in the application.
 	r.HandleFunc("GET /{$}", home.Index)
