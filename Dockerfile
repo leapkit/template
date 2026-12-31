@@ -6,14 +6,7 @@ WORKDIR /src/app
 COPY go.mod go.sum ./
 RUN go mod download
 
-# Downloading the tailwind binary
-# This is done first to leverage Docker layer caching
-RUN go tool tailo download -v v4.0.6
-
 COPY . .
-
-# Generating the Tailwind CSS styles with the tailwind binary previously downloaded.
-RUN go tool tailo --i internal/system/assets/tailwind.css -o internal/system/assets/application.css
 
 # Building the migrate command with necessary tags
 RUN CGO_ENABLED=1 go build -tags osusergo,netgo -buildvcs=false -o bin/migrate ./cmd/migrate

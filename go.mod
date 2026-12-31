@@ -11,14 +11,11 @@ require (
 require (
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/lib/pq v1.12.3 // indirect
-	github.com/spf13/pflag v1.0.6 // indirect
-	go.antoniopagano.com/tailo v0.0.11 // indirect
 	go.leapkit.dev/tools v0.2.4 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 )
 
 tool (
-	go.antoniopagano.com/tailo
 	go.leapkit.dev/tools/db
 	go.leapkit.dev/tools/dev
 )

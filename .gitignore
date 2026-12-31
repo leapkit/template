@@ -1,5 +1,2 @@
 bin/*
 database.db*
-
-# Ignore the built version of the application.css file
-internal/system/assets/application.css
