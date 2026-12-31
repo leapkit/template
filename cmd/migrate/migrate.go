@@ -6,7 +6,7 @@ import (
 	"go.leapkit.dev/core/db"
 	"go.leapkit.dev/core/env"
 	"go.leapkit.dev/template/internal"
-	"go.leapkit.dev/template/internal/migrations"
+	"go.leapkit.dev/template/internal/system"
 
 	_ "github.com/mattn/go-sqlite3" // sqlite3 driver
 )
@@ -24,7 +24,7 @@ func main() {
 		slog.Error("connecting to the database", "error", err)
 	}
 
-	err = db.RunMigrations(migrations.All, conn)
+	err = db.RunMigrations(system.Migrations, conn)
 	if err != nil {
 		slog.Error("running migrations", "error", err)
 	}
