@@ -3,8 +3,6 @@ package internal
 
 import (
 	"cmp"
-	"context"
-	"net/http"
 	"os"
 
 	"go.leapkit.dev/core/db"
@@ -35,15 +33,8 @@ var (
 	)
 )
 
-// App represents the configured HTTP server.
-type App interface {
-	Addr() string
-	Handler() http.Handler
-	ListenAndServe(ctx context.Context) error
-}
-
 // New creates the application server using the Leapkit server package.
-func New() App {
+func New() *server.Server {
 	host := cmp.Or(os.Getenv("HOST"), "0.0.0.0")
 	port := cmp.Or(os.Getenv("PORT"), "3000")
 	sessionSecret := cmp.Or(os.Getenv("SESSION_SECRET"), "d720c059-9664-4980-8169-1158e167ae57")

@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/mattn/go-sqlite3 v1.14.55
-	go.leapkit.dev/core v0.5.4
+	go.leapkit.dev/core v0.5.5-0.20261231032803-c53d29626b53
 	maragu.dev/gomponents v1.4.0
 )
 
