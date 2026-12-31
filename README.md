@@ -1,11 +1,11 @@
 ## LeapKit Template
 
-This is the LeapKit template for building web applications with Go, HTMX and Tailwind CSS.
+This is the LeapKit template for building web applications with Go, HTMX, and Gomponents.
 
 ### Getting Started
 #### Setup tools
 
-To get going make sure you have Go 1.24 installed. Once you have Go installed, you can download the required dependencies:
+To get going make sure you have Go 1.27 installed. Once you have Go installed, you can download the required dependencies:
 
 ```sh
 go mod download
@@ -25,13 +25,7 @@ Once the application is running, you can access it at http://localhost:3000.
 
 ### Building the application
 
-One important part of the build process is to build the TailwindCSS styles. The tailo tool will take care of this.
-
-```sh
-go tool tailo -i internal/system/assets/tailwind.css -o internal/system/assets/application.css
-```
-
-Then building the application can be done with the following command:
+Building the application can be done with the following command:
 
 ```sh
 go build -o bin/app ./cmd/app
