@@ -11,7 +11,7 @@ import (
 	"go.leapkit.dev/core/server"
 	"go.leapkit.dev/core/server/session"
 	"go.leapkit.dev/template/internal/home"
-	"go.leapkit.dev/template/internal/system/assets"
+	"go.leapkit.dev/template/internal/system"
 )
 
 var (
@@ -61,7 +61,7 @@ func New() App {
 		),
 
 		// Mounting the assets folder in the /assets URL path
-		server.WithAssets(assets.Files, "/assets"),
+		server.WithAssets(system.Assets, "/assets"),
 	)
 
 	// Defining the routes in the application.
