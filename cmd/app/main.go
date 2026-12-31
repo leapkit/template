@@ -17,6 +17,8 @@ import (
 // create the HTTP server and starts listening for incoming requests
 // on the specified address until interrupted.
 func main() {
+	slog.SetDefault(slog.New(slog.NewJSONHandler(os.Stdout, nil)))
+
 	if err := env.Load(); err != nil {
 		slog.Error("loading .env file", "error", err)
 	}
